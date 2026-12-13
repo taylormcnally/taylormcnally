@@ -1,6 +1,6 @@
 ### Taylor McNally
 
-I work on frontier AI and machine learning: model training, reinforcement
+I work on machine learning: model training, reinforcement
 learning and, lately, mechanistic interpretability.
 
 **Research and writing** at [forerunner.ai](https://forerunner.ai)
